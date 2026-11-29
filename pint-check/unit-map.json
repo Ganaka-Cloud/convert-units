@@ -864,6 +864,7 @@
       "MN*m/m": "meganewton * meter / meter",
       "lbf*in/in": "force_pound * inch / inch",
       "lbf*ft/ft": "force_pound * foot / foot",
+      "kip*in/in": "kip * inch / inch",
       "kip*ft/ft": "kip * foot / foot"
     }
   }

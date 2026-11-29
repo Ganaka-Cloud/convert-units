@@ -20,6 +20,7 @@ var UNITS = {
   "MN*m/m": 1e6,
   "lbf*in/in": LBF,
   "lbf*ft/ft": LBF,
+  "kip*in/in": 1e3 * LBF,
   "kip*ft/ft": 1e3 * LBF,
 };
 
@@ -45,6 +46,27 @@ tests["a slab moment of 25 kN*m/m is 25 000 N*mm/mm and 5.620 kip*ft/ft"] = func
 };
 tests["1 lbf*in/in is 4.4482 N*m/m (NIST SP 811 B.8)"] = function () {
   assert.ok(Math.abs(convert(1).from("lbf*in/in").to("N*m/m") - 4.4482216152605) < 1e-12);
+};
+// Hand calculations, independent of the library: a moment M (force x lever) spread over a width b.
+tests["by hand, 12 kip*in over 1 in is 12 kip*in/in = 12 000 x 4.4482216 N*m/m = 1 kip*ft/ft x 12"] = function () {
+  close(12 * 1000 * LBF, convert(12).from("kip*in/in").to("N*m/m"), "kip*in/in -> N*m/m");
+  close(12, convert(12).from("kip*in/in").to("kip*ft/ft"), "kip*in/in -> kip*ft/ft");
+};
+tests["by hand, 6 kN*m over 0.25 m is 24 kN*m/m = 24 000 N*mm/mm = 24 000 / 4.4482216 lbf*ft/ft"] = function () {
+  close(24000, convert(6 / 0.25).from("kN*m/m").to("N*mm/mm"), "kN*m/m -> N*mm/mm");
+  close(24000 / LBF, convert(24).from("kN*m/m").to("lbf*ft/ft"), "kN*m/m -> lbf*ft/ft");
+};
+tests["by hand, 1500 lbf*in/in is 1.5 kip*in/in and 6672.33 N*m/m"] = function () {
+  close(1.5, convert(1500).from("lbf*in/in").to("kip*in/in"), "lbf*in/in -> kip*in/in");
+  close(1500 * LBF, convert(1500).from("lbf*in/in").to("N*m/m"), "lbf*in/in -> N*m/m");
+};
+tests["Moment-per-length leaves Force alone (N, kN and lbf still describe as Force)"] = function () {
+  ["N", "kN", "lbf"].forEach(function (u) {
+    assert.strictEqual(convert().describe(u).measure, "Force", u);
+  });
+  close(LBF, convert(1).from("lbf").to("N"), "lbf -> N");
+  assert.strictEqual(convert().describe("N*m").measure, "Torque");
+  assert.strictEqual(convert().describe("Nm").measure, "Moment");
 };
 tests["Moment-per-length does not convert into Force, Moment or LineLoad"] = function () {
   assert.throws(function () {

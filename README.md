@@ -410,6 +410,7 @@ does not convert into Force, although the dimensions agree:
 * MN*m/m
 * lbf*in/in
 * lbf*ft/ft
+* kip*in/in
 * kip*ft/ft
 
 ```js

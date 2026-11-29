@@ -99,6 +99,7 @@ const LATEX_OVERRIDES = {
   "MN*m/m": "$MN\\cdot m.m^{-1}$",
   "lbf*in/in": "$lbf\\cdot in.in^{-1}$",
   "lbf*ft/ft": "$lbf\\cdot ft.ft^{-1}$",
+  "kip*in/in": "$kip\\cdot in.in^{-1}$",
   "kip*ft/ft": "$kip\\cdot ft.ft^{-1}$",
   "sqrt(Pa)": "$\\sqrt{Pa}$",
   "sqrt(kPa)": "$\\sqrt{kPa}$",
