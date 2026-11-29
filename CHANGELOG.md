@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.16.0] - 2026-11-29
+
+New measure **Moment-per-length** (SI base `N*m/m`), for a moment per unit length: a plate or shell's bending and twisting moment resultants Mx, My, Mxy, or a line moment along an edge. The length cancels dimensionally, but the measure is kept apart from Force so that a moment resultant is never shown or converted as a force. No existing unit changes, and none of the new abbreviations is shared.
+
+- Units: `N*m/m`, `N*mm/mm`, `kN*m/m`, `MN*m/m`, `lbf*in/in`, `lbf*ft/ft`, `kip*in/in`, `kip*ft/ft`. Spelt as Torque and Rotational-stiffness spell a force times a length (`N*m`, `N*m/rad`); every factor is read from the library's own Force and Length units, (force × lever) / per-length, and the metric/imperial ratio is Force's. Imperial anchor `lbf*in/in` = 1 lbf = 4.4482216152605 N*m/m (NIST SP 811 App. B.8: lb = 0.45359237 kg, g = 9.80665 m/s²).
+- `pint-check` maps all eight units (pint 0.26.1; `reference.json` regenerated). Registry: run `scripts/gen-registry.js` again after upgrading.
+
 ## [2.15.0] - 2026-11-27
 
 New measure **Linear-power** (SI base `W/m`), for power per unit length: a fuel rod's linear heat rate q', a heater cable's rating, a line's loss per length. No existing unit changes, and none of the new abbreviations is shared.

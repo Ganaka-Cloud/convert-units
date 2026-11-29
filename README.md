@@ -401,6 +401,22 @@ Power per unit length, such as a fuel rod's linear heat rate q' (SI base `W/m`):
 convert(20).from('kW/m').to('W/cm') // 200
 ```
 
+### Moment per length
+A moment per unit length, such as a plate's bending moment resultant Mx (SI base `N*m/m`). It
+does not convert into Force, although the dimensions agree:
+* N*m/m
+* N*mm/mm
+* kN*m/m
+* MN*m/m
+* lbf*in/in
+* lbf*ft/ft
+* kip*in/in
+* kip*ft/ft
+
+```js
+convert(25).from('kN*m/m').to('N*mm/mm') // 25000
+```
+
 ### Shared abbreviations
 
 A unit is identified by its measure and its abbreviation. A few abbreviations belong to more than
