@@ -393,7 +393,9 @@ tests['all possibilities'] = function () {
         'kg/m', 'g/m', 'kg/km', 'lb/ft', 'lb/in', 'lb/yd',
         'sqrt(Pa)', 'sqrt(kPa)', 'sqrt(MPa)', 'sqrt(GPa)', 'sqrt(psi)', 'sqrt(ksi)',
         // Linear-power
-        'W/m', 'W/cm', 'kW/m', 'MW/m', 'Btu/hr/ft', 'kW/ft'
+        'W/m', 'W/cm', 'kW/m', 'MW/m', 'Btu/hr/ft', 'kW/ft',
+        // Moment-per-length
+        'N*m/m', 'N*mm/mm', 'kN*m/m', 'MN*m/m', 'lbf*in/in', 'lbf*ft/ft', 'kip*ft/ft'
   ];
   // merge currency codes
   expected = expected.concat(getCurrencyCodes());

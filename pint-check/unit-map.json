@@ -856,6 +856,15 @@
       "MW/m": "megawatt / meter",
       "Btu/hr/ft": "Btu_it / hour / foot",
       "kW/ft": "kilowatt / foot"
+    },
+    "Moment-per-length": {
+      "N*m/m": "newton * meter / meter",
+      "N*mm/mm": "newton * millimeter / millimeter",
+      "kN*m/m": "kilonewton * meter / meter",
+      "MN*m/m": "meganewton * meter / meter",
+      "lbf*in/in": "force_pound * inch / inch",
+      "lbf*ft/ft": "force_pound * foot / foot",
+      "kip*ft/ft": "kip * foot / foot"
     }
   }
 }
