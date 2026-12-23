@@ -790,7 +790,13 @@
       "F/ft": "delta_degF / foot"
     },
     "Electrical-conductivity": {
-      "S/m": "siemens / meter"
+      "S/m": "siemens / meter",
+      "S/cm": "siemens / centimeter",
+      "mS/cm": "millisiemens / centimeter",
+      "μS/cm": "microsiemens / centimeter",
+      "mS/m": "millisiemens / meter",
+      "kS/m": "kilosiemens / meter",
+      "MS/m": "megasiemens / meter"
     },
     "Compressibility": {
       "1/Pa": "1 / pascal",

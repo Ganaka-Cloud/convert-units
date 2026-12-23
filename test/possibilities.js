@@ -381,6 +381,7 @@ tests['all possibilities'] = function () {
         // Temperature-gradient, Electrical-conductivity, Compressibility and Piezo-coefficient measures
         'K/m', 'F/ft',
         'S/m',
+        'S/cm', 'mS/cm', 'μS/cm', 'mS/m', 'kS/m', 'MS/m',
         '1/Pa', '1/psi',
         'm/V',
         // Stiffness shares N/m, kN/m, N/mm, lbf/ft and lbf/in with LineLoad, so they are listed twice

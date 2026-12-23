@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.17.0] - 2026-12-23
+
+**Electrical-conductivity** had one unit, `S/m`, so a value could not be shown in any other. It gains the six that are in use: `S/cm`, `mS/cm`, `μS/cm`, `mS/m`, `kS/m`, `MS/m`. The base stays `S/m`, no existing unit changes, and none of the new abbreviations is shared.
+
+- `pint-check` maps all seven units. Registry: run `scripts/gen-registry.js` again after upgrading.
+
 ## [2.16.0] - 2026-11-29
 
 New measure **Moment-per-length** (SI base `N*m/m`), for a moment per unit length: a plate or shell's bending and twisting moment resultants Mx, My, Mxy, or a line moment along an edge. The length cancels dimensionally, but the measure is kept apart from Force so that a moment resultant is never shown or converted as a force. No existing unit changes, and none of the new abbreviations is shared.

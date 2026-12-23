@@ -2016,7 +2016,13 @@
   "Electrical-conductivity": {
    "base": "ampere ** 2 * second ** 3 / kilogram / meter ** 3",
    "factors": {
-    "S/m": 1.0
+    "S/m": 1.0,
+    "S/cm": 100.0,
+    "mS/cm": 0.1,
+    "μS/cm": 9.999999999999999e-05,
+    "mS/m": 0.001,
+    "kS/m": 1000.0,
+    "MS/m": 1000000.0
    }
   },
   "Compressibility": {
