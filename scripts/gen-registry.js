@@ -99,6 +99,12 @@ const LATEX_OVERRIDES = {
   "sqrt(GPa)": "$\\sqrt{GPa}$",
   "sqrt(psi)": "$\\sqrt{psi}$",
   "sqrt(ksi)": "$\\sqrt{ksi}$",
+  "N*m/m": "$N\\cdot m.m^{-1}$",
+  "kN*m/m": "$kN\\cdot m.m^{-1}$",
+  "N*mm/mm": "$N\\cdot mm.mm^{-1}$",
+  "lbf*ft/ft": "$lbf\\cdot ft.ft^{-1}$",
+  "lbf*in/in": "$lbf\\cdot in.in^{-1}$",
+  "kip*ft/ft": "$kip\\cdot ft.ft^{-1}$",
 };
 
 // Helper: generate LaTeX string for a unit abbreviation

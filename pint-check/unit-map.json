@@ -848,6 +848,14 @@
       "sqrt(GPa)": "gigapascal ** 0.5",
       "sqrt(psi)": "psi ** 0.5",
       "sqrt(ksi)": "ksi ** 0.5"
+    },
+    "Moment-per-length": {
+      "N*m/m": "newton * meter / meter",
+      "kN*m/m": "kilonewton * meter / meter",
+      "N*mm/mm": "newton * millimeter / millimeter",
+      "lbf*ft/ft": "force_pound * foot / foot",
+      "lbf*in/in": "force_pound * inch / inch",
+      "kip*ft/ft": "kip * foot / foot"
     }
   }
 }

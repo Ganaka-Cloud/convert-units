@@ -388,6 +388,23 @@ The square root of a pressure, the unit of the elastic coefficient in contact (H
 convert(2300).from('sqrt(psi)').to('sqrt(MPa)') // 190.98, AGMA's steel-on-steel value
 ```
 
+### Moment per length
+A plate's or shell's bending or twisting moment per unit width of section, or a line moment along
+an edge (SI base `N*m/m`):
+* N*m/m
+* kN*m/m
+* N*mm/mm
+* lbf*ft/ft
+* lbf*in/in
+* kip*ft/ft
+
+It is dimensionally a force, but it never converts to `Force`, `Moment` or `Torque`.
+
+```js
+convert(12.5).from('kN*m/m').to('N*m/m') // 12500
+convert(1).from('lbf*ft/ft').to('N*m/m') // 4.4482216152605
+```
+
 ### Shared abbreviations
 
 A unit is identified by its measure and its abbreviation. A few abbreviations belong to more than

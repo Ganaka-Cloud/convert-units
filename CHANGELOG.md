@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.15.0] - 2026-11-25
+
+New measure **Moment-per-length**, so a plate's or shell's bending moment per unit width has its own unit instead of being written as a force. No existing unit changes, and none of the new abbreviations is shared.
+
+- New measure **Moment-per-length** (SI base `N*m/m`): `N*m/m`, `kN*m/m`, `N*mm/mm`, `lbf*ft/ft`, `lbf*in/in`, `kip*ft/ft`. For the bending and twisting moments of a plate or shell per unit width of section (Mx, My, Mxy) and a line moment along an edge. Imperial anchor `lbf*ft/ft` = 4.4482216152605 N*m/m (the lengths cancel, so `lbf*ft/ft` and `lbf*in/in` are the same size, 1 lbf).
+- The measure is dimensionally a force, but it is a measure of its own: it does not convert to or from `Force`, `Moment` or `Torque`.
+- Every factor follows from the exact definitions in `lib/constants.js`, and `pint-check` maps all 6 units (pint 0.26.1; `reference.json` regenerated).
+- Registry: `scripts/gen-registry.js` emits the measure; its units render as `$kN\cdot m.m^{-1}$` and so on (new entries in `LATEX_OVERRIDES`). Run it again after upgrading.
+
 ## [2.14.0] - 2026-11-10
 
 Three new measures, for engineering quantities that had no unit: a line's impedance per length, a belt's mass per length, and the elastic coefficient of contact stress. No existing unit changes, and none of the new abbreviations is shared.

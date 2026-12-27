@@ -2099,6 +2099,17 @@
     "sqrt(psi)": 83.03467524575717,
     "sqrt(ksi)": 2625.7869854899427
    }
+  },
+  "Moment-per-length": {
+   "base": "kilogram * meter / second ** 2",
+   "factors": {
+    "N*m/m": 1.0,
+    "kN*m/m": 1000.0,
+    "N*mm/mm": 1.0,
+    "lbf*ft/ft": 4.4482216152605005,
+    "lbf*in/in": 4.4482216152605005,
+    "kip*ft/ft": 4448.221615260501
+   }
   }
  }
 }
