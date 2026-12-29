@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.18.0] - 2026-12-29
+
+Nine new measures, for members that warp, for dashpots, for creep and for latent heat. No existing unit changes, and none of the new abbreviations is shared.
+
+- **Warping-constant** (SI base `m6`), for the warping constant Iw (Cw) of an open thin-walled section: `m6`, `cm6`, `mm6`, `in6`, `ft6`.
+- **Bimoment** (SI base `N*m2`), for the bimoment of a member whose warping is restrained: `N*m2`, `N*mm2`, `kN*cm2`, `kN*m2`, `MN*m2`, `lbf*in2`, `lbf*ft2`, `kip*in2`, `kip*ft2`.
+- **Twist-rate** (SI base `rad/m`), for the rate of twist of a member: `rad/m`, `rad/mm`, `deg/m`, `rad/in`, `rad/ft`, `deg/in`, `deg/ft`.
+- **Damping-coefficient** (SI base `N*s/m`), for the force per unit speed of a dashpot: `N*s/m`, `N*s/mm`, `kN*s/m`, `MN*s/m`, `lbf*s/in`, `lbf*s/ft`, `kip*s/in`, `kip*s/ft`.
+- **Rotational-damping** (SI base `N*m*s/rad`), for the moment per unit angular speed of a rotational dashpot: `N*m*s/rad`, `kN*m*s/rad`, `MN*m*s/rad`, `lbf*in*s/rad`, `lbf*ft*s/rad`, `kip*in*s/rad`, `kip*ft*s/rad`.
+- **Angular-velocity** (SI base `radps`), for an angular velocity: `radps`, `degps`, `rev/min`.
+- **Strain-rate** (SI base `1/s`), for a strain per unit time, such as a creep rate: `1/s`, `1/min`, `1/h`.
+- **Molar-energy** (SI base `J/mol`), for an energy per amount of substance, such as an activation energy: `J/mol`, `kJ/mol`.
+- **Specific-energy** (SI base `J/kg`), for a latent heat or a specific enthalpy: `J/kg`, `kJ/kg`, `Btu/lb`.
+- `rad/s`, `deg/s` and `rpm` stay units of Frequency (base `Hz`). Angular-velocity has abbreviations of its own, so that a `rad/s` written without a measure still means what it did.
+- Sources of the factors: every factor is made from exact definitions. NIST SP 811 App. B.8: in = 0.0254 m, ft = 0.3048 m, lb = 0.45359237 kg, g = 9.80665 m/s², Btu_IT = 1055.05585262 J, hence lbf = 4.4482216152605 N, kip = 1000 lbf and `Btu/lb` = 2326 J/kg. A degree is π/180 rad and a revolution 2π rad; min = 60 s, h = 3600 s. The rest are SI prefixes.
+- `pint-check` maps all the new units (`reference.json` is to be generated again with pint 0.26.1). Registry: run `scripts/gen-registry.js` again after upgrading.
+
 ## [2.17.0] - 2026-12-23
 
 **Electrical-conductivity** had one unit, `S/m`, so a value could not be shown in any other. It gains the six that are in use: `S/cm`, `mS/cm`, `μS/cm`, `mS/m`, `kS/m`, `MS/m`. The base stays `S/m`, no existing unit changes, and none of the new abbreviations is shared.

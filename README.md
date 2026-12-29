@@ -417,6 +417,116 @@ does not convert into Force, although the dimensions agree:
 convert(25).from('kN*m/m').to('N*mm/mm') // 25000
 ```
 
+### Warping constant
+The warping constant Iw (Cw) of an open thin-walled section (SI base `m6`):
+* m6
+* cm6
+* mm6
+* in6
+* ft6
+
+```js
+convert(1).from('in6').to('cm6') // 268.535...
+```
+
+### Bimoment
+The bimoment of a member with restrained warping (SI base `N*m2`):
+* N*m2
+* N*mm2
+* kN*cm2
+* kN*m2
+* MN*m2
+* lbf*in2
+* lbf*ft2
+* kip*in2
+* kip*ft2
+
+```js
+convert(2.5).from('kN*m2').to('N*m2') // 2500
+```
+
+### Rate of twist
+The angle a member twists through per unit length (SI base `rad/m`):
+* rad/m
+* rad/mm
+* deg/m
+* rad/in
+* rad/ft
+* deg/in
+* deg/ft
+
+```js
+convert(1).from('rad/m').to('deg/m') // 57.2957...
+```
+
+### Damping coefficient
+The force per unit speed of a dashpot (SI base `N*s/m`):
+* N*s/m
+* N*s/mm
+* kN*s/m
+* MN*s/m
+* lbf*s/in
+* lbf*s/ft
+* kip*s/in
+* kip*s/ft
+
+```js
+convert(12).from('kN*s/m').to('N*s/mm') // 12
+```
+
+### Rotational damping
+The moment per unit angular speed of a rotational dashpot (SI base `N*m*s/rad`):
+* N*m*s/rad
+* kN*m*s/rad
+* MN*m*s/rad
+* lbf*in*s/rad
+* lbf*ft*s/rad
+* kip*in*s/rad
+* kip*ft*s/rad
+
+```js
+convert(1).from('lbf*ft*s/rad').to('N*m*s/rad') // 1.3558...
+```
+
+### Angular velocity
+An angular velocity (SI base `radps`, rad/s). `rad/s`, `deg/s` and `rpm` are units of Frequency, whose base is Hz, so these have abbreviations of their own:
+* radps
+* degps
+* rev/min
+
+```js
+convert(60).from('rev/min').to('radps') // 6.2831...
+```
+
+### Strain rate
+A strain per unit time, such as a creep rate (SI base `1/s`):
+* 1/s
+* 1/min
+* 1/h
+
+```js
+convert(3.6).from('1/h').to('1/s') // 0.001
+```
+
+### Molar energy
+An energy per amount of substance, such as an activation energy (SI base `J/mol`):
+* J/mol
+* kJ/mol
+
+```js
+convert(300).from('kJ/mol').to('J/mol') // 300000
+```
+
+### Specific energy
+An energy per unit mass, such as a latent heat (SI base `J/kg`):
+* J/kg
+* kJ/kg
+* Btu/lb
+
+```js
+convert(1).from('Btu/lb').to('J/kg') // 2326
+```
+
 ### Shared abbreviations
 
 A unit is identified by its measure and its abbreviation. A few abbreviations belong to more than
