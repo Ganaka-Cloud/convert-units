@@ -17,7 +17,7 @@ Nine new measures, for members that warp, for dashpots, for creep and for latent
 - **Specific-energy** (SI base `J/kg`), for a latent heat or a specific enthalpy: `J/kg`, `kJ/kg`, `Btu/lb`.
 - `rad/s`, `deg/s` and `rpm` stay units of Frequency (base `Hz`). Angular-velocity has abbreviations of its own, so that a `rad/s` written without a measure still means what it did.
 - Sources of the factors: every factor is made from exact definitions. NIST SP 811 App. B.8: in = 0.0254 m, ft = 0.3048 m, lb = 0.45359237 kg, g = 9.80665 m/s², Btu_IT = 1055.05585262 J, hence lbf = 4.4482216152605 N, kip = 1000 lbf and `Btu/lb` = 2326 J/kg. A degree is π/180 rad and a revolution 2π rad; min = 60 s, h = 3600 s. The rest are SI prefixes.
-- `pint-check` maps all the new units (`reference.json` is to be generated again with pint 0.26.1). Registry: run `scripts/gen-registry.js` again after upgrading.
+- `pint-check` maps all the new units (pint 0.26.1; `reference.json` regenerated). Registry: run `scripts/gen-registry.js` again after upgrading.
 
 ## [2.17.0] - 2026-12-23
 
