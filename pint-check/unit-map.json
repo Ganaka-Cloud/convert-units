@@ -872,6 +872,71 @@
       "lbf*ft/ft": "force_pound * foot / foot",
       "kip*in/in": "kip * inch / inch",
       "kip*ft/ft": "kip * foot / foot"
+    },
+    "Warping-constant": {
+      "m6": "meter ** 6",
+      "cm6": "centimeter ** 6",
+      "mm6": "millimeter ** 6",
+      "in6": "inch ** 6",
+      "ft6": "foot ** 6"
+    },
+    "Bimoment": {
+      "N*m2": "newton * meter ** 2",
+      "N*mm2": "newton * millimeter ** 2",
+      "kN*cm2": "kilonewton * centimeter ** 2",
+      "kN*m2": "kilonewton * meter ** 2",
+      "MN*m2": "meganewton * meter ** 2",
+      "lbf*in2": "force_pound * inch ** 2",
+      "lbf*ft2": "force_pound * foot ** 2",
+      "kip*in2": "kip * inch ** 2",
+      "kip*ft2": "kip * foot ** 2"
+    },
+    "Twist-rate": {
+      "rad/m": "radian / meter",
+      "rad/mm": "radian / millimeter",
+      "deg/m": "degree / meter",
+      "rad/in": "radian / inch",
+      "rad/ft": "radian / foot",
+      "deg/in": "degree / inch",
+      "deg/ft": "degree / foot"
+    },
+    "Damping-coefficient": {
+      "N*s/m": "newton * second / meter",
+      "N*s/mm": "newton * second / millimeter",
+      "kN*s/m": "kilonewton * second / meter",
+      "MN*s/m": "meganewton * second / meter",
+      "lbf*s/in": "force_pound * second / inch",
+      "lbf*s/ft": "force_pound * second / foot",
+      "kip*s/in": "kip * second / inch",
+      "kip*s/ft": "kip * second / foot"
+    },
+    "Rotational-damping": {
+      "N*m*s/rad": "newton * meter * second / radian",
+      "kN*m*s/rad": "kilonewton * meter * second / radian",
+      "MN*m*s/rad": "meganewton * meter * second / radian",
+      "lbf*in*s/rad": "force_pound * inch * second / radian",
+      "lbf*ft*s/rad": "force_pound * foot * second / radian",
+      "kip*in*s/rad": "kip * inch * second / radian",
+      "kip*ft*s/rad": "kip * foot * second / radian"
+    },
+    "Angular-velocity": {
+      "radps": "radian / second",
+      "degps": "degree / second",
+      "rev/min": "revolution / minute"
+    },
+    "Strain-rate": {
+      "1/s": "1 / second",
+      "1/min": "1 / minute",
+      "1/h": "1 / hour"
+    },
+    "Molar-energy": {
+      "J/mol": "joule / mole",
+      "kJ/mol": "kilojoule / mole"
+    },
+    "Specific-energy": {
+      "J/kg": "joule / kilogram",
+      "kJ/kg": "kilojoule / kilogram",
+      "Btu/lb": "Btu_it / pound"
     }
   }
 }

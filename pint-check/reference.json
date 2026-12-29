@@ -2129,6 +2129,98 @@
     "kip*in/in": 4448.221615260501,
     "kip*ft/ft": 4448.221615260501
    }
+  },
+  "Warping-constant": {
+   "base": "meter ** 6",
+   "factors": {
+    "m6": 1.0,
+    "cm6": 1.0000000000000002e-12,
+    "mm6": 1e-18,
+    "in6": 2.685358665400959e-10,
+    "ft6": 0.0008018438009148617
+   }
+  },
+  "Bimoment": {
+   "base": "kilogram * meter ** 3 / second ** 2",
+   "factors": {
+    "N*m2": 1.0,
+    "N*mm2": 1e-06,
+    "kN*cm2": 0.1,
+    "kN*m2": 1000.0,
+    "MN*m2": 1000000.0,
+    "lbf*in2": 0.002869814657301464,
+    "lbf*ft2": 0.41325331065141085,
+    "kip*in2": 2.8698146573014642,
+    "kip*ft2": 413.25331065141086
+   }
+  },
+  "Twist-rate": {
+   "base": "radian / meter",
+   "factors": {
+    "rad/m": 1.0,
+    "rad/mm": 1000.0,
+    "deg/m": 0.017453292519943295,
+    "rad/in": 39.37007874015748,
+    "rad/ft": 3.2808398950131235,
+    "deg/in": 0.6871375007851691,
+    "deg/ft": 0.0572614583987641
+   }
+  },
+  "Damping-coefficient": {
+   "base": "kilogram / second",
+   "factors": {
+    "N*s/m": 1.0,
+    "N*s/mm": 1000.0,
+    "kN*s/m": 1000.0,
+    "MN*s/m": 1000000.0,
+    "lbf*s/in": 175.12683524647645,
+    "lbf*s/ft": 14.59390293720637,
+    "kip*s/in": 175126.83524647643,
+    "kip*s/ft": 14593.902937206369
+   }
+  },
+  "Rotational-damping": {
+   "base": "kilogram * meter ** 2 / radian / second",
+   "factors": {
+    "N*m*s/rad": 1.0,
+    "kN*m*s/rad": 1000.0,
+    "MN*m*s/rad": 1000000.0,
+    "lbf*in*s/rad": 0.11298482902761671,
+    "lbf*ft*s/rad": 1.3558179483314006,
+    "kip*in*s/rad": 112.98482902761671,
+    "kip*ft*s/rad": 1355.8179483314004
+   }
+  },
+  "Angular-velocity": {
+   "base": "radian / second",
+   "factors": {
+    "radps": 1.0,
+    "degps": 0.017453292519943295,
+    "rev/min": 0.10471975511965977
+   }
+  },
+  "Strain-rate": {
+   "base": "1 / second",
+   "factors": {
+    "1/s": 1.0,
+    "1/min": 0.016666666666666666,
+    "1/h": 0.0002777777777777778
+   }
+  },
+  "Molar-energy": {
+   "base": "kilogram * meter ** 2 / mole / second ** 2",
+   "factors": {
+    "J/mol": 1.0,
+    "kJ/mol": 1000.0
+   }
+  },
+  "Specific-energy": {
+   "base": "meter ** 2 / second ** 2",
+   "factors": {
+    "J/kg": 1.0,
+    "kJ/kg": 1000.0,
+    "Btu/lb": 2326.0
+   }
   }
  }
 }

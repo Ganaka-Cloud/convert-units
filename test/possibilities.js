@@ -396,7 +396,25 @@ tests['all possibilities'] = function () {
         // Linear-power
         'W/m', 'W/cm', 'kW/m', 'MW/m', 'Btu/hr/ft', 'kW/ft',
         // Moment-per-length
-        'N*m/m', 'N*mm/mm', 'kN*m/m', 'MN*m/m', 'lbf*in/in', 'lbf*ft/ft', 'kip*in/in', 'kip*ft/ft'
+        'N*m/m', 'N*mm/mm', 'kN*m/m', 'MN*m/m', 'lbf*in/in', 'lbf*ft/ft', 'kip*in/in', 'kip*ft/ft',
+        // Warping-constant
+        'm6', 'cm6', 'mm6', 'in6', 'ft6',
+        // Bimoment
+        'N*m2', 'N*mm2', 'kN*cm2', 'kN*m2', 'MN*m2', 'lbf*in2', 'lbf*ft2', 'kip*in2', 'kip*ft2',
+        // Twist-rate
+        'rad/m', 'rad/mm', 'deg/m', 'rad/in', 'rad/ft', 'deg/in', 'deg/ft',
+        // Damping-coefficient
+        'N*s/m', 'N*s/mm', 'kN*s/m', 'MN*s/m', 'lbf*s/in', 'lbf*s/ft', 'kip*s/in', 'kip*s/ft',
+        // Rotational-damping
+        'N*m*s/rad', 'kN*m*s/rad', 'MN*m*s/rad', 'lbf*in*s/rad', 'lbf*ft*s/rad', 'kip*in*s/rad', 'kip*ft*s/rad',
+        // Angular-velocity
+        'radps', 'degps', 'rev/min',
+        // Strain-rate
+        '1/s', '1/min', '1/h',
+        // Molar-energy
+        'J/mol', 'kJ/mol',
+        // Specific-energy
+        'J/kg', 'kJ/kg', 'Btu/lb'
   ];
   // merge currency codes
   expected = expected.concat(getCurrencyCodes());
